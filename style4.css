@@ -1,0 +1,29 @@
+[href^="tel"]{
+  color: green;
+  font-weight: bold;
+}
+[href^="mailto"]{
+  color: violet;
+  font-weight: bold;
+}
+[href$=".pdf"]{
+  color: red;
+}
+[href*="urgence"]{
+  color: yellow;
+}
+[title="Sur rendez-vous"]{
+  color: brown;
+}
+[data-etat*="critique"]{
+  color: pink;
+}
+[data-etat="ferme"]{
+  color: gray;
+}
+[lang|="ar"]{
+  direction: rtl;
+}
+[type="number"]{
+  border: 3px solid blue;
+}
